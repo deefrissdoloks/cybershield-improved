@@ -1,6 +1,6 @@
 <div align="center">
 
-![CyberShield Improved](assets/header.svg)
+![CyberShield Improved](header.svg)
 
 **A cybersecurity-themed website, refined.**
 
