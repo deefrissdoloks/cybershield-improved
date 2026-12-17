@@ -1,170 +1,75 @@
+<div align="center">
 
-# 🛡️ CyberShield
+![CyberShield Improved](assets/header.svg)
 
-**CyberShield** adalah website edukasi keamanan siber yang dirancang untuk membantu pengguna memahami pentingnya keamanan digital dan mengenali berbagai risiko yang dapat terjadi saat menggunakan internet.
+**A cybersecurity-themed website, refined.**
 
-Website ini menyediakan materi edukasi, tips keamanan, informasi tools, serta simulasi sederhana yang dapat digunakan sebagai media pembelajaran dasar mengenai cybersecurity.
+`HTML` `Frontend` `Responsive`
 
+[Portfolio](https://deefrissdoloks.github.io/defris-dolokaribu-portfolio/) · [GitHub](https://github.com/deefrissdoloks) · [Email](mailto:defrisdoloksaribu@gmail.com)
 
+</div>
 
+---
 
+## At a glance
 
-## 🎯 Tujuan Project
+| | |
+|---|---|
+| **Type** | Web / Frontend |
+| **Status** | Completed |
+| **Author** | Defris Doloksaribu, D3 Computer Technology, Institut Teknologi Del |
 
-CyberShield dibuat sebagai project pembelajaran untuk mengenalkan konsep dasar keamanan siber dengan cara yang lebih sederhana dan mudah dipahami.
+## Why this project
 
-Melalui website ini, pengguna dapat mempelajari beberapa hal seperti:
+This is a revision of my first CyberShield website. The goal was a cleaner, more consistent presentation of the same content.
 
-- 🔐 Pentingnya menjaga keamanan akun
-- 🌐 Risiko saat menggunakan internet
-- 🕵️ Mengenali ancaman keamanan digital
-- 🛡️ Cara menjaga data dan informasi pribadi
-- 💡 Tips untuk meningkatkan keamanan digital
-- 🧰 Mengenal beberapa tools yang berkaitan dengan cybersecurity
-- 🎯 Mencoba simulasi sederhana mengenai keamanan siber
+## Features
 
- 
+- Static website built with HTML
+- Revised layout and presentation compared to the original
 
-## ✨ Fitur Website
+## Tech stack
 
-### 🏠 Home
+| Area | Technology |
+|---|---|
+| Markup | HTML |
 
-Halaman utama yang menjadi pintu masuk pengguna ke website CyberShield.
+## Key concepts
 
-### 📚 Edukasi
+**Static site**: plain HTML files, no server or database needed.
 
-Berisi informasi dan materi dasar mengenai keamanan siber untuk membantu pengguna memahami konsep cybersecurity.
+## Getting started
 
-### 💡 Tips Keamanan
+```bash
+git clone https://github.com/deefrissdoloks/cybershield-improved.git
+cd cybershield-improved
+# open index.html in your browser
+```
 
-Menyediakan berbagai tips sederhana yang dapat diterapkan dalam aktivitas digital sehari-hari.
+## What I learned
 
-### 🧰 Cybersecurity Tools
+Improving an existing site: what was changed and why.
 
-Menyediakan informasi mengenai tools yang dapat digunakan untuk pembelajaran dan pengenalan keamanan siber.
+## Roadmap / to-do
 
-### 🎯 Simulasi
+- [ ] Screenshots (desktop and mobile)
+- [ ] List of pages/sections
+- [ ] What exactly was improved versus the first version
+- [ ] Live link if published with GitHub Pages
 
-Menyediakan simulasi sederhana sebagai media pembelajaran agar pengguna dapat memahami konsep keamanan siber secara lebih interaktif.
+<!-- Screenshots: put images in docs/ and uncomment
+![Screenshot](docs/screenshot.png)
+-->
 
-### ℹ️ About
+## License
 
-Berisi informasi mengenai project CyberShield dan tujuan pembuatannya.
+<!-- Add a LICENSE file (MIT is common for portfolio projects) -->
 
- 
+---
 
-## 🛠️ Teknologi yang Digunakan
+<div align="center">
 
-Project ini dibuat menggunakan teknologi web dasar:
+Built by **Defris Doloksaribu** · Feedback and collaboration welcome
 
-| Teknologi | Penggunaan |
-|-----------|------------|
-| HTML5 | Struktur dan konten halaman website |
-| CSS3 | Tampilan, layout, dan styling |
-| JavaScript | Interaksi dan fungsi website |
-
-  
-
-## 📂 Struktur Project
-
- 
-cybershield_improved/
-│
-├── index.html
-├── about.html
-├── edukasi.html
-├── simulasi.html
-├── tips.html
-├── tools.html
-│
-├── style.css
-├── script.js
-│
-├── cyber.png
-├── foto2.png
-├── foto3.jpg
-└── foto4.png
-
-📄 File HTML
-index.html → Halaman utama
-about.html → Informasi tentang CyberShield
-edukasi.html → Materi edukasi cybersecurity
-simulasi.html → Halaman simulasi
-tips.html → Tips keamanan digital
-tools.html → Informasi cybersecurity tools
-🎨 File CSS
-style.css → Mengatur tampilan dan desain website.
-⚙️ File JavaScript
-script.js → Mengatur fungsi dan interaksi pada website.
-🚀 Cara Menjalankan Project
-
-CyberShield merupakan website berbasis HTML, CSS, dan JavaScript sehingga dapat dijalankan langsung melalui browser.
-
-1. Clone repository
-**git clone https://github.com/defrisdoloksaribu/cybershield-improved.git**
-2. Masuk ke folder project
-**cd cybershield-improved**
-3. Jalankan website
-**index.html**
-
-Buka file:
-
-index.html
-
-menggunakan browser seperti Google Chrome atau Microsoft Edge.
-
-🌐 Halaman Website
-
-CyberShield memiliki beberapa halaman utama:
-
-Home
- ├── About
- ├── Edukasi
- ├── Simulasi
- ├── Tips
- └── Tools
-🎓 Fokus Pembelajaran
-
-Project ini dikembangkan sebagai media pembelajaran untuk memahami dasar-dasar:
-
-Web development
-HTML
-CSS
-JavaScript
-Cybersecurity awareness
-Keamanan digital
-Interaksi pengguna pada website
-🔒 Catatan Keamanan
-
-CyberShield dibuat untuk tujuan edukasi dan pembelajaran.
-
-Informasi dan simulasi yang tersedia pada website ditujukan untuk membantu pengguna memahami konsep dasar keamanan siber dan meningkatkan awareness terhadap risiko keamanan digital.
-
-📌 Status Project
-
-Status: Active Development 🚧
-
-Project masih dapat dikembangkan dengan menambahkan fitur, materi edukasi, simulasi, serta peningkatan tampilan dan interaksi website.
-
-🔮 Pengembangan Selanjutnya
-
-Beberapa pengembangan yang dapat dilakukan:
-
- Menambahkan lebih banyak materi cybersecurity
- Menambahkan simulasi interaktif
- Menambahkan quiz keamanan siber
- Meningkatkan responsive design
- Menambahkan dark mode
- Menambahkan sistem skor pada simulasi
- Menambahkan halaman dokumentasi
- Meningkatkan interaksi menggunakan JavaScript
-👨‍💻 Developer
-
-Defris Doloksaribu
-
-Computer Technology Student
-Interested in Web Development, IoT, Networking, Cloud Infrastructure, and Cybersecurity.
-
-📜 License
-
-Project ini dibuat untuk tujuan pembelajaran dan pengembangan kemampuan dalam bidang teknologi informasi.
+</div>
